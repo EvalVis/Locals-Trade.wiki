@@ -1,1 +1,1 @@
-![](‪D:\Downloads\diagram.png)
+![]
